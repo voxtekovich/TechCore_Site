@@ -3,9 +3,7 @@
     /* Основной графитовый фон */
     --bg-card: rgb(24, 27, 35);
     /* Фон карточек, шапки и форм */
-    --primary: rgb(79, 70, 229);
-    /* Главный цвет кнопок (индиго) */
-    --primary-hover: rgb(67, 56, 202);
+    --hover: rgba(56, 189, 248, 0.1);
     /* Цвет кнопок при наведении */
     --accent: rgb(56, 189, 248);
     /* Голубой акцент для деталей и бейджей */
@@ -16,6 +14,7 @@
     --border: rgb(39, 44, 57);
     /* Цвет рамок */
     --bloom: rgba(56, 189, 248, 0.1);
+    /* Цвет свечения */
 }
 
 * {
@@ -114,22 +113,6 @@ p {
 
 /* #endregion */
 
-/* #region --- СЕТКИ --- */
-.three-columns {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.two-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-    align-items: center;
-}
-
-/* #endregion */
-
 /* #region --- КАРТОЧКИ ТОВАРОВ И БЛОКОВ --- */
 .card-box {
     background: var(--bg-card);
@@ -139,12 +122,12 @@ p {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: 0.3s
+    transition: 0.2s ease;
 }
 
 .card-box:hover {
     border-color: var(--accent);
-    box-shadow: 0 0 10px 5px var(--bloom);
+    box-shadow: 0 0 5px 5px var(--bloom);
 }
 
 .card-image {
@@ -164,8 +147,52 @@ p {
     background: var(--bg-page);
 }
 
+.price-tag {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-top: 14px;
+}
+
 /* #endregion */
 
-ul {
-    list-style: none;
+/* #region --- СЕТКИ --- */
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+/* #endregion */
+
+/* #region --- КНОПКИ, ЯРЛЫКИ И ССЫЛКИ --- */
+.button {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 16px;
+    background: var(--bg-card);
+    color: var(--accent);
+    padding: 11px 22px;
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.button:hover {
+    background-color: var(--hover);
+}
+
+/* #endregion */
+
