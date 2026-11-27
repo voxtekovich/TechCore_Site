@@ -13,8 +13,6 @@
     /* Серый текст для описаний */
     --border: rgb(39, 44, 57);
     /* Цвет рамок */
-    --bloom: rgba(56, 189, 248, 0.1);
-    /* Цвет свечения */
 }
 
 * {
@@ -127,7 +125,7 @@ p {
 
 .card-box:hover {
     border-color: var(--accent);
-    box-shadow: 0 0 5px 5px var(--bloom);
+    box-shadow: 0 0 5px 5px var(--hover);
 }
 
 .card-image {
@@ -185,13 +183,26 @@ p {
     text-decoration: none;
     text-align: center;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
     transition: 0.2s ease;
 }
 
 .button:hover {
     background-color: var(--hover);
+}
+
+.tag-badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    background: var(--hover);
+    color: var(--accent);
+    border: 1px solid var(--hover);
 }
 
 /* #endregion */
