@@ -15,6 +15,7 @@
     /* Серый текст для описаний */
     --border: rgb(39, 44, 57);
     /* Цвет рамок */
+    --bloom: rgba(56, 189, 248, 0.1);
 }
 
 * {
@@ -49,6 +50,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 
 .logo {
@@ -137,11 +139,12 @@ p {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    transition: 0.3s
 }
 
 .card-box:hover {
     border-color: var(--accent);
-    transition: 0.5s
+    box-shadow: 0 0 10px 5px var(--bloom);
 }
 
 .card-image {
@@ -162,3 +165,7 @@ p {
 }
 
 /* #endregion */
+
+ul {
+    list-style: none;
+}
