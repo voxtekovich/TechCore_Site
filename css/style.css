@@ -269,6 +269,13 @@ p {
     text-align: center;
 }
 
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
 /* #endregion */
 
 /* #region --- ТАБЛИЦЫ И КОРЗИНА --- */
