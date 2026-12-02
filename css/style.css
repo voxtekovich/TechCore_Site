@@ -233,6 +233,10 @@ p {
     gap: 16px;
 }
 
+.form-container h2 {
+    text-align: center;
+}
+
 .form-container label {
     display: flex;
     flex-direction: column;
@@ -252,6 +256,17 @@ p {
     border: 1px solid var(--border);
     border-radius: 6px;
     font-size: 15px;
+    font-family: inherit;
+}
+
+.form-container .button {
+    align-self: center;
+    font-family: inherit;
+    /* Чтобы <button> брал шрифт и жирность (600) как у ссылок <a> */
+}
+
+.form-container .more-link {
+    text-align: center;
 }
 
 /* #endregion */
