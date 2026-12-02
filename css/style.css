@@ -50,7 +50,7 @@ header {
 
 }
 
-.logo {
+.site-logo {
     font-size: 24px;
     font-weight: 800;
     color: var(--text-main);
@@ -58,7 +58,7 @@ header {
     letter-spacing: 1.5px;
 }
 
-.logo span {
+.site-logo span {
     color: var(--accent);
 }
 
@@ -189,7 +189,8 @@ p {
 }
 
 .button:hover {
-    background-color: var(--hover);
+    background-color: var(--accent);
+    color: var(--bg-card);
 }
 
 .tag-badge {
@@ -205,5 +206,117 @@ p {
     border: 1px solid var(--hover);
 }
 
+.more-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.more-link:hover {
+    text-decoration: underline;
+}
+
 /* #endregion */
 
+/* #region --- ФОРМЫ (Вход, Регистрация, Заказ) --- */
+.form-container {
+    width: 450px;
+    margin: 0 auto;
+    background: var(--bg-card);
+    padding: 32px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-container label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select {
+    width: 100%;
+    padding: 11px;
+    background: var(--bg-page);
+    color: var(--text-main);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* #endregion */
+
+/* #region --- ТАБЛИЦЫ И КОРЗИНА --- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    margin-bottom: 20px;
+}
+
+.data-table th,
+.data-table td {
+    padding: 15px 18px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+.data-table th {
+    background: rgb(31, 36, 48);
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+.cart-total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+/* #endregion */
+
+/* #region --- ПОДВАЛ САЙТА (CSS Grid) --- */
+footer {
+    background: rgb(10, 12, 16);
+    border-top: 1px solid var(--border);
+    padding: 45px 0;
+    margin-top: auto;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    color: var(--text-muted);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+footer ul a:hover {
+    color: var(--accent);
+}
+
+/* #endregion */
