@@ -278,26 +278,7 @@ p {
 
 /* #endregion */
 
-/* #region --- ТАБЛИЦЫ И КОРЗИНА --- */
-.data-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: var(--bg-card);
-    margin-bottom: 20px;
-}
-
-.data-table th,
-.data-table td {
-    padding: 15px 18px;
-    border: 1px solid var(--border);
-    text-align: left;
-}
-
-.data-table th {
-    background: rgb(31, 36, 48);
-    color: var(--text-main);
-    font-weight: 600;
-}
+/* #region --- КОРЗИНА --- */
 
 .cart-total-box {
     display: flex;
@@ -307,6 +288,50 @@ p {
     padding: 22px;
     border: 1px solid var(--border);
     border-radius: 10px;
+}
+
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 24px;
+}
+
+.cart-item-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cart-item-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    background: rgb(11, 13, 18);
+}
+
+.cart-item h3,
+.cart-item .price-tag {
+    margin: 0;
+}
+
+.cart-total-box h3 {
+    margin-bottom: 0;
+}
+
+.cart-total-box .button {
+    margin-top: 0;
 }
 
 /* #endregion */
