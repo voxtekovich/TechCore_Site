@@ -29,12 +29,28 @@ body {
     flex-direction: column;
     min-height: 100vh;
     line-height: 1.6;
-    scrollbar-gutter: stable;
 }
 
 .container {
     width: 1140px;
     margin: 0 auto;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
 }
 
 /* #region --- ШАПКА И МЕНЮ --- */
@@ -221,7 +237,7 @@ p {
 
 /* #endregion */
 
-/* #region --- ФОРМЫ (Вход, Регистрация, Заказ) --- */
+/* #region --- ФОРМЫ --- */
 .form-container {
     width: 450px;
     margin: 0 auto;
@@ -263,7 +279,6 @@ p {
 .form-container .button {
     align-self: center;
     font-family: inherit;
-    /* Чтобы <button> брал шрифт и жирность (600) как у ссылок <a> */
 }
 
 .form-container .more-link {
@@ -340,6 +355,32 @@ p {
 .cart-item:hover {
     border-color: var(--accent);
     box-shadow: 0 0 5px 5px var(--hover);
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.order-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 24px;
+    transition: 0.2s ease;
+}
+
+.order-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 5px 5px var(--hover);
+}
+
+.order-card .price-tag {
+    margin: 0;
 }
 
 /* #endregion */
