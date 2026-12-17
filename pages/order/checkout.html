@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Оформление заказа — TECHCORE</title>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="../../index.html" class="site-logo">TECH<span>CORE</span></a>
+            <nav>
+                <ul>
+                    <li><a href="../shop/catalog.html">Каталог</a></li>
+                    <li><a href="../info/about.html">О нас</a></li>
+                    <li><a href="../info/reviews.html">Отзывы</a></li>
+                    <li><a href="../info/contacts.html">Контакты</a></li>
+                    <li><a href="cart.html">Корзина</a></li>
+                    <li><a href="../profile/account.html" class="profile-link">Профиль</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <form class="form-container" action="orders.html">
+            <h2>Оформление заказа</h2>
+            <label>Получатель:
+                <input type="text" placeholder="Смирнов Артём Алексеевич" required>
+            </label>
+            <label>Телефон для связи:
+                <input type="tel" placeholder="+7 (900) 000-00-00" required>
+            </label>
+            <label>Способ получения:
+                <select>
+                    <option>Самовывоз из шоурума (г. Ижевск, ул. Пушкинская, 185)</option>
+                    <option>Курьерская доставка до двери</option>
+                </select>
+            </label>
+            <label>Способ оплаты:
+                <select>
+                    <option>Картой при получении</option>
+                    <option>Онлайн по СБП</option>
+                </select>
+            </label>
+            <p><strong>К оплате: 22 480 ₽</strong></p>
+            <button type="submit" class="button">Подтвердить заказ</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container footer-columns">
+            <div>
+                <a href="../../index.html" class="site-logo">TECH<span>CORE</span></a>
+                <p>Компьютеры, комплектующие и периферия.</p>
+            </div>
+            <div>
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="../info/about.html">О нас</a></li>
+                    <li><a href="../info/reviews.html">Отзывы</a></li>
+                    <li><a href="../info/contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="../profile/account.html">Личный кабинет</a></li>
+                    <li><a href="orders.html">Список заказов</a></li>
+                    <li><a href="cart.html">Корзина</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -29,6 +29,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     line-height: 1.6;
+    scrollbar-gutter: stable;
 }
 
 .container {
@@ -288,6 +289,7 @@ p {
     padding: 22px;
     border: 1px solid var(--border);
     border-radius: 10px;
+    transition: 0.2s ease;
 }
 
 .cart-list {
@@ -305,6 +307,7 @@ p {
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 18px 24px;
+    transition: 0.2s ease;
 }
 
 .cart-item-info {
@@ -334,9 +337,14 @@ p {
     margin-top: 0;
 }
 
+.cart-item:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 5px 5px var(--hover);
+}
+
 /* #endregion */
 
-/* #region --- ПОДВАЛ САЙТА (CSS Grid) --- */
+/* #region --- ПОДВАЛ САЙТА --- */
 footer {
     background: rgb(10, 12, 16);
     border-top: 1px solid var(--border);
@@ -346,7 +354,7 @@ footer {
 
 .footer-columns {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, auto);
     gap: 30px;
 }
 
@@ -357,7 +365,7 @@ footer ul {
 footer a {
     color: var(--text-muted);
     text-decoration: none;
-    display: block;
+    display: inline-block;
     margin-bottom: 8px;
     font-size: 14px;
 }
