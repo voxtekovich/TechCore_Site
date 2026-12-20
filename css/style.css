@@ -53,7 +53,7 @@ body {
     background: var(--accent);
 }
 
-/* #region --- ШАПКА И МЕНЮ --- */
+/* #region ШАПКА И МЕНЮ */
 header {
     background: var(--bg-card);
     border-bottom: 1px solid var(--border);
@@ -68,6 +68,8 @@ header {
 }
 
 .site-logo {
+    display: inline-flex;
+    align-items: center;
     font-size: 24px;
     font-weight: 800;
     color: var(--text-main);
@@ -85,6 +87,10 @@ nav ul {
     gap: 28px;
     align-items: center;
 }
+nav li {
+    display: flex;
+    align-items: center;
+}
 
 nav a {
     text-decoration: none;
@@ -98,13 +104,24 @@ nav a:hover {
 }
 
 nav .profile-link {
-    color: var(--accent);
-    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 28px;
+    height: 28px;
+    margin-right: 10px;
+}
+
+.user-img {
+    width: 28px;
+    height: 28px;
 }
 
 /* #endregion */
 
-/* #region --- ОСНОВНАЯ ОБЛАСТЬ --- */
+/* #region ОСНОВНАЯ ОБЛАСТЬ */
 main {
     flex: 1;
     padding: 40px 0;
@@ -128,7 +145,7 @@ p {
 
 /* #endregion */
 
-/* #region --- КАРТОЧКИ ТОВАРОВ И БЛОКОВ --- */
+/* #region КАРТОЧКИ ТОВАРОВ И БЛОКОВ */
 .card-box {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -140,7 +157,12 @@ p {
     transition: 0.2s ease;
 }
 
-.card-box:hover {
+.interactive-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+.interactive-card:hover {
     border-color: var(--accent);
     box-shadow: 0 0 5px 5px var(--hover);
 }
@@ -171,7 +193,7 @@ p {
 
 /* #endregion */
 
-/* #region --- СЕТКИ --- */
+/* #region СЕТКИ */
 .three-columns {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -187,7 +209,7 @@ p {
 
 /* #endregion */
 
-/* #region --- КНОПКИ, ЯРЛЫКИ И ССЫЛКИ --- */
+/* #region КНОПКИ, ЯРЛЫКИ И ССЫЛКИ */
 .button {
     display: inline-block;
     width: fit-content;
@@ -237,7 +259,7 @@ p {
 
 /* #endregion */
 
-/* #region --- ФОРМЫ --- */
+/* #region ФОРМЫ */
 .form-container {
     width: 450px;
     margin: 0 auto;
@@ -294,7 +316,7 @@ p {
 
 /* #endregion */
 
-/* #region --- КОРЗИНА --- */
+/* #region КОРЗИНА */
 
 .cart-total-box {
     display: flex;
@@ -385,7 +407,112 @@ p {
 
 /* #endregion */
 
-/* #region --- ПОДВАЛ САЙТА --- */
+/* #region СТРАНИЦА ТОВАРА */
+.breadcrumbs {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.breadcrumbs a {
+    display: inline;
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    color: var(--accent);
+}
+
+.product-gallery {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.product-thumbs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.thumb-item {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    padding: 6px;
+    border-radius: 6px;
+    background: var(--bg-page);
+    border: 1px solid var(--border);
+    cursor: pointer;
+}
+
+.thumb-item:hover,
+.active-thumb {
+    border-color: var(--accent);
+}
+
+.product-image {
+    flex: 1;
+    min-width: 0;
+    height: 360px;
+    object-fit: contain;
+    padding: 16px;
+    border-radius: 8px;
+    background: rgb(11, 13, 18);
+}
+
+.product-price {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 14px;
+}
+
+.delivery-note {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.delivery-note p {
+    margin-bottom: 6px;
+}
+
+.delivery-note strong {
+    color: var(--text-main);
+}
+
+.specs-list {
+    list-style: none;
+}
+
+.specs-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+}
+
+.specs-list li:last-child {
+    border-bottom: none;
+}
+
+.specs-list li span:first-child {
+    color: var(--text-muted);
+}
+
+.specs-list li span:last-child {
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+/* #endregion */
+
+/* #region ПОДВАЛ САЙТА */
 footer {
     background: rgb(10, 12, 16);
     border-top: 1px solid var(--border);

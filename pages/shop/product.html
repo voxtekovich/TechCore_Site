@@ -10,44 +10,75 @@
 <body>
     <header>
         <div class="container header-content">
-            <a href="../../index.html" class="site-logo">TECH<span>CORE</span></a>
-            <nav>
+            <a href="../../index.html" class="site-logo">
+                <img src="../../images/logo.svg" alt="Логотип" class="logo-img">
+                TECH<span>CORE</span>
+            </a>
+            <nav class="nav">
                 <ul>
-                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="../shop/catalog.html">Каталог</a></li>
                     <li><a href="../info/about.html">О нас</a></li>
                     <li><a href="../info/reviews.html">Отзывы</a></li>
                     <li><a href="../info/contacts.html">Контакты</a></li>
                     <li><a href="../order/cart.html">Корзина</a></li>
-                    <li><a href="../profile/account.html" class="profile-link">Профиль</a></li>
+                    <li><a href="../profile/account.html" class="profile-link">
+                            <img src="../../images/user.svg" alt="Профиль" class="user-img"></a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main class="container">
-        <div class="card-box two-columns">
-            <div>
-                <img src="../../images/pc.jpg" alt="ПК TECHCORE Pro" class="banner-image">
+        <nav class="breadcrumbs">
+            <a href="../../index.html">Главная</a> /
+            <a href="catalog.html">Каталог</a> /
+            <span>ПК TECHCORE Pro</span>
+        </nav>
+
+        <section class="content-section card-box two-columns">
+            <div class="product-gallery">
+                <div class="product-thumbs">
+                    <img src="../../images/pc.jfif" alt="Вид спереди" class="thumb-item active-thumb">
+                    <img src="../../images/pc.jfif" alt="Вид сбоку" class="thumb-item">
+                    <img src="../../images/pc.jfif" alt="Внутренняя компоновка" class="thumb-item">
+                </div>
+                <img src="../../images/pc.jfif" alt="ПК TECHCORE Pro" class="product-image">
             </div>
+
             <div>
                 <span class="tag-badge">В НАЛИЧИИ • ГАРАНТИЯ 3 ГОДА</span>
                 <h1>ПК TECHCORE Pro</h1>
-                <p class="price-tag">89 900 ₽</p>
-                <p>Производительный и тихий системный блок для работы с ресурсоёмкими программами, графикой,
-                    программирования и повседневных задач.</p>
-                <p><strong>Процессор:</strong> Intel Core i5-14400 (10 ядер)</p>
-                <p><strong>Оперативная память:</strong> 32 ГБ DDR5 5600 МГц</p>
-                <p><strong>Накопитель:</strong> 1 ТБ NVMe M.2 SSD</p>
-                <p><strong>Система охлаждения:</strong> Бесшумный башенный кулер</p>
+                <p class="product-price">89 900 ₽</p>
+                <p>Производительный и тихий системный блок для работы, графики и программирования. Собран и
+                    протестирован
+                    инженерами TECHCORE.</p>
                 <a href="../order/cart.html" class="button">Добавить в корзину</a>
+                <div class="delivery-note">
+                    <p>• Самовывоз в Ижевске — <strong>сегодня, бесплатно</strong></p>
+                    <p>• Курьерская доставка — <strong>завтра</strong></p>
+                </div>
             </div>
-        </div>
+        </section>
+
+        <section class="content-section card-box">
+            <h2>Технические характеристики</h2>
+            <ul class="specs-list">
+                <li><span>Процессор</span><span>Intel Core i5-14400 (10 ядер, до 4.7 ГГц)</span></li>
+                <li><span>Оперативная память</span><span>32 ГБ DDR5 5600 МГц</span></li>
+                <li><span>Накопитель SSD</span><span>1 ТБ NVMe M.2</span></li>
+                <li><span>Система охлаждения</span><span>Башенный кулер с тихим вентилятором</span></li>
+                <li><span>Блок питания</span><span>650 Вт, 80+ Bronze</span></li>
+            </ul>
+        </section>
     </main>
 
     <footer>
         <div class="container footer-columns">
             <div>
-                <a href="../../index.html" class="site-logo">TECH<span>CORE</span></a>
+                <a href="../../index.html" class="site-logo">
+                    <img src="../../images/logo.svg" alt="Логотип" class="logo-img">
+                    TECH<span>CORE</span>
+                </a>
                 <p>Компьютеры, комплектующие и периферия.</p>
             </div>
             <div>
