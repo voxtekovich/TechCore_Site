@@ -29,9 +29,24 @@
     </header>
     <main class="container">
         <h1>Каталог компьютеров и периферии</h1>
+        <div class="catalog-toolbar">
+            <div class="filter-tags">
+                <a href="catalog.html" class="filter-chip active-chip">Все товары (9)</a>
+                <a href="catalog.html" class="filter-chip">Системные блоки</a>
+                <a href="catalog.html" class="filter-chip">Клавиатуры</a>
+                <a href="catalog.html" class="filter-chip">Мыши</a>
+                <a href="catalog.html" class="filter-chip">Мониторы</a>
+            </div>
+        
+            <select class="sort-select" aria-label="Сортировка">
+                <option>Сначала популярные</option>
+                <option>Сначала дешевле</option>
+                <option>Сначала дороже</option>
+            </select>
+        </div>
+
         <div class="three-columns">
 
-            <!-- Ряд 1 -->
             <a href="product.html" class="card-box interactive-card">
                 <img src="../../images/pc.jfif" alt="ПК TECHCORE Pro" class="card-image">
                 <span class="tag-badge">СИСТЕМНЫЙ БЛОК</span>
@@ -59,7 +74,6 @@
                 <span class="button">Подробнее</span>
             </a>
 
-            <!-- Ряд 2 -->
             <a href="product.html" class="card-box interactive-card">
                 <img src="../../images/monitor.jfif" alt="Монитор Dell UltraSharp 27" class="card-image">
                 <span class="tag-badge">МОНИТОРЫ</span>
@@ -87,7 +101,6 @@
                 <span class="button">Подробнее</span>
             </a>
 
-            <!-- Ряд 3 -->
             <a href="product.html" class="card-box interactive-card">
                 <img src="../../images/mouse.jfif" alt="Мышь Logitech MX Anywhere 3S" class="card-image">
                 <span class="tag-badge">МЫШИ</span>

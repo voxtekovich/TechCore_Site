@@ -13,6 +13,8 @@
     /* Серый текст для описаний */
     --border: rgb(39, 44, 57);
     /* Цвет рамок */
+    --footer: rgb(10, 12, 16);
+    /* Цвет подвала */
 }
 
 * {
@@ -87,6 +89,7 @@ nav ul {
     gap: 28px;
     align-items: center;
 }
+
 nav li {
     display: flex;
     align-items: center;
@@ -298,6 +301,10 @@ p {
     font-family: inherit;
 }
 
+.form-container textarea {
+    resize: vertical;
+}
+
 .form-container .button {
     align-self: center;
     font-family: inherit;
@@ -407,6 +414,66 @@ p {
 
 /* #endregion */
 
+/* #region ФИЛЬТРЫ ТОВАРОВ */
+.catalog-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.filter-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-chip {
+    padding: 8px 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.filter-chip:hover {
+    border-color: var(--accent);
+    color: var(--text-main);
+}
+
+.active-chip {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-main);
+}
+
+.active-chip:hover {
+    color: var(--text-main);
+}
+
+.sort-select {
+    padding: 9px 14px;
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.sort-select:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+/* #endregion */
+
 /* #region СТРАНИЦА ТОВАРА */
 .breadcrumbs {
     font-size: 14px;
@@ -415,7 +482,6 @@ p {
 }
 
 .breadcrumbs a {
-    display: inline;
     color: var(--text-muted);
     text-decoration: none;
 }
@@ -427,14 +493,12 @@ p {
 .product-gallery {
     display: flex;
     gap: 14px;
-    align-items: flex-start;
 }
 
 .product-thumbs {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    flex-shrink: 0;
 }
 
 .thumb-item {
@@ -446,6 +510,7 @@ p {
     background: var(--bg-page);
     border: 1px solid var(--border);
     cursor: pointer;
+    transition: border-color 0.2 ease;
 }
 
 .thumb-item:hover,
@@ -514,7 +579,7 @@ p {
 
 /* #region ПОДВАЛ САЙТА */
 footer {
-    background: rgb(10, 12, 16);
+    background: var(--footer);
     border-top: 1px solid var(--border);
     padding: 45px 0;
     margin-top: auto;
