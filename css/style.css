@@ -146,6 +146,7 @@ p {
     color: var(--text-muted);
 }
 
+
 /* #endregion */
 
 /* #region КАРТОЧКИ ТОВАРОВ И БЛОКОВ */
@@ -180,11 +181,29 @@ p {
 }
 
 .banner-image {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
+    width: auto;
+    max-width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
     border-radius: 6px;
-    background: var(--bg-page);
+}
+
+.hero-banner {
+    background: var(--bg-card);
+    border-left: 4px solid var(--accent);
+    padding: 36px;
+}
+
+.hero-banner h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.hero-banner h1 span {
+    color: var(--accent);
 }
 
 .price-tag {
@@ -403,10 +422,7 @@ p {
     transition: 0.2s ease;
 }
 
-.order-card:hover {
-    border-color: var(--accent);
-    box-shadow: 0 0 5px 5px var(--hover);
-}
+
 
 .order-card .price-tag {
     margin: 0;
@@ -510,7 +526,7 @@ p {
     background: var(--bg-page);
     border: 1px solid var(--border);
     cursor: pointer;
-    transition: border-color 0.2 ease;
+
 }
 
 .thumb-item:hover,
@@ -525,7 +541,7 @@ p {
     object-fit: contain;
     padding: 16px;
     border-radius: 8px;
-    background: rgb(11, 13, 18);
+    background: var(--bg-page);
 }
 
 .product-price {
